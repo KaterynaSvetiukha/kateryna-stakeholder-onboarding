@@ -18,4 +18,5 @@ Kateryna Svetiukha
 
 ## Linear
 
-Робочий трекер онбордингу: [персональний Linear-проєкт](https://linear.app/stakeholder). Поточний ticket: [STU-185](https://linear.app/stakeholder/issue/STU-185).
+Робочий трекер онбордингу: https://linear.app/studcit/project/kateryna-stakeholder-onboarding-708edbbe78da/overview.
+Поточний ticket: https://linear.app/studcit/issue/STU-185/01-pravila-onbordingu-ta-stvorennya-repozitoriyu.
