@@ -32,6 +32,14 @@ git pull --ff-only
 git push
 ```
 
+## Спостереження після `git add`
+
+Після додавання другого рядка до `example.txt` команда `git diff` не показала змін, оскільки всі зміни файлу вже були перенесені до staging area.
+
+Команда `git diff --staged` показала доданий рядок, оскільки вона порівнює staging area з останнім commit у repository.
+
+Тимчасовий рядок був видимий у `git diff`, доки залишався лише в working tree. Команда `git restore example.txt` прибрала цю unstaged-зміну та повернула файл до версії зі staging area. Уже staged-другий рядок при цьому не зник.
+
 ## Безпечне скасування локальних змін
 
 Before discarding anything, inspect the change with `git diff` and confirm that it is not needed.
