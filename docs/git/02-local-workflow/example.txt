@@ -1,0 +1,2 @@
+This is an example file for the local Git workflow.
+This line demonstrates a staged change.
