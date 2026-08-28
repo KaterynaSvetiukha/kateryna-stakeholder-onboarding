@@ -1,8 +1,8 @@
 import "./App.css";
-import { TeamPage } from "./modules/07-props-composition/TeamPage";
+import { StakeholderPage } from "./modules/08-lists-rendering/StakeholderPage";
 
 function App() {
-  return <TeamPage />;
+  return <StakeholderPage />;
 }
 
 export default App;
