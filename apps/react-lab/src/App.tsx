@@ -1,9 +1,9 @@
 import "./App.css";
-import { ShortlistPage } from "./modules/09-events-state/ShortlistPage";
+import { StakeholderFormPage } from "./modules/10-forms/StakeholderFormPage";
 
 
 function App() {
-  return <ShortlistPage />;
+  return <StakeholderFormPage />;
 }
 
 export default App;
