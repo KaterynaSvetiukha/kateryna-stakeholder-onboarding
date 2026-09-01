@@ -1,9 +1,9 @@
 import "./App.css";
-import { StakeholderFormPage } from "./modules/10-forms/StakeholderFormPage";
+import { StructuredStatePage } from "./modules/11-structured-state/StructuredStatePage";
 
 
 function App() {
-  return <StakeholderFormPage />;
+  return <StructuredStatePage />;
 }
 
 export default App;
