@@ -560,3 +560,116 @@ body {
 .success-summary li {
   margin-bottom: 6px;
 }
+
+/* --- СТИЛІ ДЛЯ МОДУЛЯ 11 --- */
+.structured-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.control-panel {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.search-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 15px;
+}
+.role-select {
+  padding: 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  background: white;
+}
+.create {
+  background: #b02b2b;
+  color: white;
+}
+.create:disabled {
+  background: #e69a9a;
+  cursor: not-allowed;
+}
+
+.stakeholder-form {
+  background: #ffebeb;
+  border: 1px solid #f8bebe;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+.stakeholder-form h3 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #b02b2b;
+}
+.form-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.form-row input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 4px;
+}
+.editor-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.cancel {
+  border: 1px solid black;
+}
+
+.stakeholder-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.stakeholder-table th,
+.stakeholder-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #edf2f7;
+}
+.stakeholder-table th {
+  background: #f7fafc;
+  font-weight: 600;
+  color: #4a5568;
+  border-bottom: 1px solid #7b2525;
+}
+.badge-role {
+  background: #fbe1bc;
+  display: flex;
+  border-radius: 20px;
+  padding: 5px 10px;
+  align-items: center;
+  justify-content: center;
+}
+.table-actions {
+  display: flex;
+  gap: 8px;
+}
+.edit {
+  background: #d2d4f1;
+  padding: 6px 12px;
+}
+.delete {
+  background: #fed7d7;
+  color: #c53030;
+  padding: 6px 12px;
+}
+
