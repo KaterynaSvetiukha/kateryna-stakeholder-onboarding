@@ -17,3 +17,7 @@ Route::get('/training/info', [InfoController::class, 'index']);
 Route::get('/training/stakeholders', [StakeholderController::class, 'index'])->name('training.stakeholders.index');
 Route::get('/training/stakeholders/{stakeholder}', [StakeholderController::class, 'show'])->name('training.stakeholders.show')
 ->whereNumber('stakeholder');
+
+Route::post('/training/stakeholders/validate', [StakeholderController::class, 'store'])->name('training.stakeholders.store');
+Route::put('/training/stakeholders/{stakeholder}/validate', [StakeholderController::class, 'update'])->name('training.stakeholders.update')
+->whereNumber('stakeholder');
