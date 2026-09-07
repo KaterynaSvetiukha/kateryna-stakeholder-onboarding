@@ -3,6 +3,8 @@
 namespace App\Http\Controllers\Training;
 
 use App\Http\Controllers\Controller;
+use App\Http\Requests\Training\StoreStakeholderRequest;
+use App\Http\Requests\Training\UpdateStakeholderRequest;
 use Illuminate\Http\Request;
 
 class StakeholderController extends Controller
@@ -27,6 +29,24 @@ class StakeholderController extends Controller
 
         return response()->json([
             'data' => $record
+        ]);
+    }
+
+    public function store(StoreStakeholderRequest $request) {
+        return response()->json([
+            'data' => $request->validated()
+        ]);
+    }
+
+    public function update(UpdateStakeholderRequest $request, int $id) {
+        $record = collect(self::ARRAY)->firstWhere('id', $id);
+
+        if (!$record) {
+            abort(404);
+        }
+
+        return response()->json([
+            'data' => $request->validated()
         ]);
     }
 }
