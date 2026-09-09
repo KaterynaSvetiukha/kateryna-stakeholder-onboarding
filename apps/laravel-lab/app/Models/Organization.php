@@ -10,6 +10,8 @@ class Organization extends Model
 {
     use HasFactory;
 
+    protected $fillable = ['name', 'domain'];
+
     public function stakeholders() {
         return $this->HasMany(Stakeholder::class);
     }

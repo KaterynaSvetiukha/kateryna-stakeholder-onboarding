@@ -15,6 +15,7 @@ Route::get('/health', function () {
 Route::get('/training/info', [InfoController::class, 'index']);
 
 Route::get('/training/stakeholders', [StakeholderController::class, 'index'])->name('training.stakeholders.index');
+Route::get('/training/stakeholders/query', [StakeholderController::class, 'query'])->name('training.stakeholders.query');
 Route::get('/training/stakeholders/{stakeholder}', [StakeholderController::class, 'show'])->name('training.stakeholders.show')
 ->whereNumber('stakeholder');
 
