@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Training;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Training\StoreStakeholderRequest;
 use App\Http\Requests\Training\UpdateStakeholderRequest;
+use App\Models\Stakeholder;
 use Illuminate\Http\Request;
 
 class StakeholderController extends Controller
@@ -47,6 +48,28 @@ class StakeholderController extends Controller
 
         return response()->json([
             'data' => $request->validated()
+        ]);
+    }
+
+    public function query(Request $request) {
+        $query = Stakeholder::query();
+
+        if ($request->boolean('active')) {
+            $query->active();
+        }
+
+        if($request->filled('role')) {
+            $query->forRole($request->role);
+        }
+
+        if ($request->filled('search')) {
+            $query->search($request->search);
+        }
+
+        $data = $query->orderedByInfluence()->get();
+
+        return response()->json([
+            'data' => $data
         ]);
     }
 }
